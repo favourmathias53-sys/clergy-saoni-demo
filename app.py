@@ -334,6 +334,133 @@ footer {
     </p>
 </section>
 
+<style>
+.reviews-section {
+    background: #ffffff;
+    text-align: center;
+}
+
+.review-rating {
+    margin: 20px auto 35px;
+}
+
+.review-rating .score {
+    font-size: 48px;
+    font-weight: bold;
+    color: #101c32;
+}
+
+.review-rating .stars {
+    color: #d9b76c;
+    font-size: 25px;
+    letter-spacing: 4px;
+}
+
+.review-rating p {
+    color: #667085;
+    margin-top: 8px;
+}
+
+.review-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+    text-align: left;
+}
+
+.review-card {
+    background: #f7f8fa;
+    padding: 30px;
+    border-radius: 8px;
+    border-top: 4px solid #d9b76c;
+}
+
+.review-card .stars {
+    color: #d9b76c;
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.review-card p {
+    color: #4b5563;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.review-card h3 {
+    color: #101c32;
+    font-size: 16px;
+}
+
+.review-card small {
+    color: #8a94a6;
+}
+
+.google-label {
+    display: inline-block;
+    margin-top: 25px;
+    color: #667085;
+    font-size: 13px;
+}
+</style>
+
+<section class="section reviews-section" id="reviews">
+
+    <h2>What Our Clients Say</h2>
+
+    <p class="subtitle">
+        The satisfaction of our clients is at the heart of everything we do.
+    </p>
+
+    <div class="review-rating">
+        <div class="score">4.7/5</div>
+        <div class="stars">★★★★★</div>
+        <p>Based on 10 Google reviews</p>
+    </div>
+
+    <div class="review-grid">
+
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>
+                "They showed me clean, well-managed properties in good
+                locations. They understand what their clients want and
+                deliver accordingly. Kudos guys!"
+            </p>
+            <h3>Chiamaka Dominics</h3>
+            <small>Google Review · 8 months ago</small>
+        </div>
+
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>
+                "They listened to exactly what I wanted and didn't waste
+                my time showing irrelevant properties. Their
+                professionalism is top-notch. 100% recommend."
+            </p>
+            <h3>Glory Ihueze</h3>
+            <small>Google Review · 8 months ago</small>
+        </div>
+
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>
+                "Very reliable team. They delivered exactly what they
+                promised and kept me informed throughout the process."
+            </p>
+            <h3>Anjorin Adeola</h3>
+            <small>Google Review · 8 months ago</small>
+        </div>
+
+    </div>
+
+    <span class="google-label">
+        Customer feedback sourced from the company's Google Business Profile.
+    </span>
+
+</section>
+
+
 <section class="section">
     <h2>What We Do</h2>
     <p class="subtitle">Property solutions tailored to your needs.</p>
